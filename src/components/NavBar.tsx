@@ -12,7 +12,7 @@ function NavBar(props: Props) {
   const pagePath = location.pathname;
   
   return (
-    <div className="flex gap-4 pl-4 border-b-2 border-border w-full bg-black/50 backdrop-blur-xs">
+    <div className="flex gap-4 pl-4 w-full bg-black/50 backdrop-blur-xs shadow-md/20">
       {props.links.map((link, i) => (
         <Link
           key={i}

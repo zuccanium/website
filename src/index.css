@@ -16,14 +16,17 @@
 }
 
 @theme inline {
-  --color-border: var(--color-border)
+  --color-border: var(--color-border);
 }
 
 @layer base {
   a {
     @apply flex items-center underline hover:no-underline
   }
-  * {
-    @apply scrollbar-track-transparent scrollbar-thumb-white
+  h1 {
+    @apply text-4xl mb-2
   }
+  /* * {
+    @apply scrollbar-track-transparent scrollbar-thumb-white
+  } */
 }
