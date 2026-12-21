@@ -3,9 +3,10 @@
 
 :root {
   --color-border: #66aaff;
+  --color-select: #66aaff;
 
-  font: 18px/145% "Jetbrains Mono";
-  letter-spacing: 0.18px;
+  font: 18px/150% "Jetbrains Mono";
+  letter-spacing: 0.1px;
   color-scheme: light dark;
   color: #ffffff;
   background: #000000;
@@ -17,9 +18,26 @@
 
 @theme inline {
   --color-border: var(--color-border);
+  --color-select: var(--color-select);
+  --animate-jiggle: jiggle 2s ease-in-out infinite;
+
+  @keyframes jiggle {
+    0% {
+      transform: rotate(-2deg)
+    }
+    50% {
+      transform: rotate(2deg)
+    }
+    100% {
+      transform: rotate(-2deg)
+    }
+  }
 }
 
 @layer base {
+  * {
+    @apply selection:bg-select
+  }
   a {
     @apply flex items-center underline hover:no-underline
   }
