@@ -21,6 +21,9 @@
 
 @layer base {
   a {
-    @apply flex items-center font-semibold underline hover:no-underline
+    @apply flex items-center underline hover:no-underline
+  }
+  * {
+    @apply scrollbar-track-transparent scrollbar-thumb-white
   }
 }
