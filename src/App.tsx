@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router";
 import "./App.css";
-import Portfolio from "./pages/projects/Projects";
+import Portfolio from "./pages/portfolio/Portfolio";
 import Landing from "./pages/landing/Landing";
 import Evil from "./pages/evil/Evil";
 import Layout from "./components/Layout";
