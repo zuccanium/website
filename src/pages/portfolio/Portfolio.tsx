@@ -102,7 +102,7 @@ function Portfolio() {
                   the extra symbols were added to make parsing easier.
                   <br />
                   <br />
-                  there's a <Link to="/compiler">demo page</Link> if you want to see it in action!
+                  there's a <Link to="/tools/h-diminished-compiler">demo page</Link> if you want to see it in action!
                 </div>
               </div>
             </Project>
