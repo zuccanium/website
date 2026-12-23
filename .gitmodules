@@ -1,0 +1,3 @@
+[submodule "h-diminished"]
+	path = h-diminished
+	url = https://github.com/zuccanium/h-diminished.git
