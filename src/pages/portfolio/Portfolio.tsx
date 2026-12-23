@@ -115,7 +115,7 @@ function Portfolio() {
                   this started in very early 2023, when i implemented the <Link to="https://en.wikipedia.org/wiki/Xorshift">xorshift algorithm</Link> in the type system. since then, i've used the knowledge i gained from it in most other big TypeScript projects.
                   <br />
                   <br />
-                  in mid 2026, during the process of making <Link to="#zuh">Zuh</Link>, i thought it would be fun to implement an entire parser combinator, so i stayed up really late (it was summer) and did that!
+                  in mid 2026, during the process of making <Link to="#zuh">Zuh</Link>, i thought it would be fun to implement an entire parser combinator, so i stayed up really late (it was summer) and <Link to="https://github.com/zuccanium/typescript-type-system-parser-combinator">did that</Link>!
                   the the demo should be right next to this text.
                 </div>
                 <div>
