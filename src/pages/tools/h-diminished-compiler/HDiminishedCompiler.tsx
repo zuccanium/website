@@ -26,16 +26,14 @@ class Main {
 function HDiminishedCompiler() {
   const [code, setCode] = useState<string>(defaultCode);
   const [output, setOutput] = useState<string>("");
-  const [currentTokenized, setCurrentTokenized] = useState<(TOKEN_TYPE | number | string)[]>();
+  const [, setCurrentTokenized] = useState<(TOKEN_TYPE | number | string)[]>();
   const [currentTree, setCurrentTree] = useState<CompilationUnit>();
   const [currentIl, setCurrentIl] = useState<ILCode>();
-  const [currentInterpreter, setCurrentInterpreter] = useState<ILInterpreter>();
+  const [, setCurrentInterpreter] = useState<ILInterpreter>();
 
   let locallyUpdatingOutput = output;
 
   setConsoleLog(function() {
-    const newLines = [];
-
     for(let i = 0; i < arguments.length; i++) {
       let arg = arguments[i];
 
