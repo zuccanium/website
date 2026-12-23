@@ -9,7 +9,7 @@ function Layout() {
         { name: "portfolio", to: "/portfolio" },
         { name: "evil", to: "/evil" }
       ]}/>
-      <div className="flex-1 flex flex-col min-h-0">
+      <div className="flex-1 h-full min-h-0">
         <Outlet />
       </div>
     </div>

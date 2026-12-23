@@ -19,7 +19,7 @@ function Landing() {
             <br/>
             <p>i'm a high school senior from Portland, Oregon who likes programming, STEM, art, video games, and all possible intersections of those.</p>
             <br/>
-            <p>i do <Link to="/portfolio" className="inline">stuff</Link> related to them sometimes (like <Link to="/portfolio/windgodgirl" className="inline">the thing in the background</Link> :{">"}).</p>
+            <p>i do <Link to="/portfolio">stuff</Link> related to them sometimes (like <Link to="/portfolio/#wind-god-girl">the thing in the background</Link> :{">"}).</p>
           </div>
           <div className="backdrop-blur-xs p-2">
             <img
