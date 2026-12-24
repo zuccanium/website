@@ -5,7 +5,7 @@
   --color-border: #66aaff;
   --color-select: #66aaff;
 
-  font: 18px/150% "Jetbrains Mono";
+  font: 18px/150% "Jetbrains Mono", monospace;
   letter-spacing: 0.1px;
   color-scheme: light dark;
   color: #ffffff;
