@@ -65,3 +65,19 @@
     @apply scrollbar-track-transparent scrollbar-thumb-white
   } */
 }
+
+@layer utilities {
+  @keyframes scroll-parallax {
+    0% {
+      background-position-y: 0;
+    }
+    100% {
+      background-position-y: calc(-1 * var(--scroll-parallax-offset));
+    }
+  }
+
+  .scroll-parallax {
+    animation: scroll-parallax linear both;
+    animation-timeline: scroll();
+  }
+}

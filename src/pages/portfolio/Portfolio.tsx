@@ -31,12 +31,8 @@ function Portfolio() {
   }, [location]);
 
   return (
-    <main className="w-full h-screen perspective-near overflow-y-auto overflow-x-hidden">
-      <img
-        src={threadspinnerrotated}
-        className="w-screen fixed inset-0 pointer-events-none -z-1 object-cover scale-250 blur-xs select-none brightness-85 saturate-120 -translate-z-100"
-      />
-      <div className="flex justify-center">
+    <main className={`w-full h-screen overflow-y-auto overflow-x-hidden`}>
+      <div className="flex justify-center bg-[url('src/pages/portfolio/assets/threadspinnerrotated.png')] bg-fixed bg-cover scroll-parallax [--scroll-parallax-offset:400px]">
         <div className="bg-black/50 backdrop-blur-lg md:w-250 px-5 py-2 shadow-2xl translate-z-0">
           <div className="h-8" />
           <section>
