@@ -1,5 +1,6 @@
 import { Link } from "react-router";
-import windgodgirl from "../../assets/windgodgirl.mp4"
+import windgodgirl from "./assets/windgodgirl.mp4"
+import avatar from "./assets/avatar.png"
 
 function Landing() {
   return (
@@ -24,7 +25,7 @@ function Landing() {
           </div>
           <div className="backdrop-blur-xs p-2 flex justify-center items-center">
             <img
-              src="https://avatars.githubusercontent.com/u/62302900?v=4"
+              src={avatar}
               className="opacity-80 drop-shadow-[0_0_10px_rgb(0_0_0/0.4)] animate-jiggle w-45 h-45 md:w-auto md:h-auto"
             />
           </div>

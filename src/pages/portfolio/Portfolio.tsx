@@ -10,6 +10,7 @@ import glowtracer from "./assets/shaders/glowtracer.mp4";
 import fft from "./assets/fft.png";
 import tsparser from "./assets/tsparser.png";
 import hdim from "./assets/hdim.png";
+import gooberhelperdemo from "./assets/gooberhelperdemo.mp4";
 import AutoPlayVideo from "./components/AutoPlayVideo";
 
 function Portfolio() {
@@ -43,7 +44,7 @@ function Portfolio() {
             <Project name="GooberHelper" id="gooberhelper">
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
-                  <AutoPlayVideo src="https://github.com/user-attachments/assets/94643343-9d08-46db-8b67-1592fd643b6e"/>
+                  <AutoPlayVideo src={gooberhelperdemo}/>
                   <sub>
                     ^ Celeste gameplay to demostrate GooberHelper features. this movement is <b>very much not possible</b> in regular Celeste.
                   </sub>
