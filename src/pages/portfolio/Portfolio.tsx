@@ -41,14 +41,18 @@ function Portfolio() {
             <p>here you can find all of my projects that i feel proud enough to present. some items will have interactive demos, so feel free to click links!</p>
           </section>
           <Category name="programming">
-            <Project name="GooberHelper" id="gooberhelper">
-              <div className="grid md:grid-cols-2 gap-4">
+            <Project
+              name="GooberHelper"
+              id="gooberhelper"
+              visual={
                 <div>
                   <AutoPlayVideo src={gooberhelperdemo}/>
                   <sub>
                     ^ Celeste gameplay to demostrate GooberHelper features. this movement is <b>very much not possible</b> in regular Celeste.
                   </sub>
                 </div>
+              }
+              description={
                 <div>
                   <Link to="https://github.com/zuccanium/GooberHelper">GooberHelper</Link> is a mod for <Link to="https://store.steampowered.com/app/504230/Celeste/">Celeste</Link> that adds wacky physics and visual modifications to the game.
                   <br />
@@ -56,10 +60,21 @@ function Portfolio() {
                   i started it in 2023 when i wanted to push the limits of what's possible in Celeste's physics engine, and since then i've been developing and maintaining it as more Celeste players and mappers use it.
                   as of writing this, it has 33k downloads on its <Link to="https://gamebanana.com/mods/513512">GameBanana page</Link>
                 </div>
-              </div>
-            </Project>
-            <Project name="Zuh" id="zuh">
-              <div className="grid md:grid-cols-2 gap-4">
+              }
+            />
+            <Project
+              name="Zuh"
+              id="zuh"
+              flipped
+              visual={
+                <div>
+                  <img src={zuhplaceholder} />
+                  <sub>
+                    ^ example of Zuh code and demo of Visual Studio Code extension.
+                  </sub>
+                </div>
+              }
+              description={
                 <div>
                   <Link to="https://github.com/zuccanium/Zuh">Zuh</Link> is a domain-specific programming language i made in C# to solve a problem in a bigger project.
                   <br />
@@ -70,20 +85,18 @@ function Portfolio() {
                   since nothing fit those constraints, i made it myself!
                   the language has a CLI for compiling Zuh files and a Visual Studio Code extension for editing them.
                 </div>
-                <div>
-                  <img src={zuhplaceholder} />
-                  <sub>
-                    ^ example of Zuh code and demo of Visual Studio Code extension.
-                  </sub>
-                </div>
-              </div>
-            </Project>
-            <Project name="h-diminished">
-              <div className="grid md:grid-cols-2 gap-4">
+              }
+            />
+            <Project
+              name="h-diminished"
+              id="h-diminished"
+              visual={
                 <div>
                   <img src={hdim} />
                   <sub>^ example code being compiled and executed.</sub>
                 </div>
+              }
+              description={
                 <div>
                   <Link to="https://github.com/zuccanium/h-diminished">h-diminished</Link> is a bytecode-compiler written in a single TypeScript file for a C#-like programming language. 
                   <br />
@@ -95,10 +108,19 @@ function Portfolio() {
                   <br />
                   there's a <Link to="/tools/h-diminished-compiler">demo page</Link> if you want to see it in action!
                 </div>
-              </div>
-            </Project>
-            <Project name="TypeScript metaprogramming">
-              <div className="grid md:grid-cols-2 gap-4">
+              }
+            />
+            <Project
+              name="TypeScript metaprogramming"
+              id="typescript-metaprogramming"
+              flipped
+              visual={
+                <div>
+                  <img src={tsparser} />
+                  <sub>^ parser combinator library created entirely within the type system, with a math parser to demonstrate it. (notice how it correctly calculates -(1 - 5) / (1 + 1) * 10 - 1 as 19.)</sub>
+                </div>
+              }
+              description={
                 <div>
                   i have a weird obsession with TypeScript metaprogramming (programming using TS's turing complete type system).
                   <br />
@@ -109,16 +131,14 @@ function Portfolio() {
                   in mid 2026, during the process of making <Link to="#zuh">Zuh</Link>, i thought it would be fun to implement an entire parser combinator, so i stayed up really late (it was summer) and <Link to="https://github.com/zuccanium/typescript-type-system-parser-combinator">did that</Link>!
                   the the demo should be right next to this text.
                 </div>
-                <div>
-                  <img src={tsparser} />
-                  <sub>^ parser combinator library created entirely within the type system, with a math parser to demonstrate it. (notice how it correctly calculates -(1 - 5) / (1 + 1) * 10 - 1 as 19.)</sub>
-                </div>
-              </div>
-            </Project>
+              }
+            />
           </Category>
           <Category name="art">
-            <Project name="GLSL shaders">
-              <div className="grid md:grid-cols-2 gap-4">
+            <Project
+              name="GLSL shaders"
+              id="glsl-shaders"
+              visual={
                 <div className="grid grid-cols-2 grid-rows-2 gap-2">
                   <div>
                     <AutoPlayVideo src={dentist} />
@@ -137,6 +157,8 @@ function Portfolio() {
                     <sub><Link to="https://www.shadertoy.com/view/fcByRt">"thread spinner sdajklfehfgl"</Link></sub>
                   </div>
                 </div>
+              }
+              description={
                 <div>
                   i've been teaching myself graphics programming for years, so i've learned how to create some pretty cool GLSL shaders.
                   <br />
@@ -147,10 +169,19 @@ function Portfolio() {
                   <br />
                   it's like drawing/painting with math and programming, and i love all of those things.
                 </div>
-              </div>
-            </Project>
-            <Project name="FFT image distorting">
-              <div className="grid md:grid-cols-2 gap-4">
+              }
+            />
+            <Project
+              name="FFT image distorting"
+              id="fft-image-distortion"
+              flipped
+              visual={
+                <div>
+                  <img src={fft} />
+                  <sub>^ the tool applied to a photo i took at the beach. i'm really proud of how this turned out.</sub>
+                </div>
+              }
+              description={
                 <div>
                   i built <Link to="/fft">a tool</Link> that uses WebGPU to
                   compute the <Link to="https://en.wikipedia.org/wiki/Fast_Fourier_transform">Fast Fourier Transform</Link> of an image,
@@ -161,16 +192,14 @@ function Portfolio() {
                   i even implemented <Link to="https://en.wikipedia.org/wiki/Chirp_Z-transform#:~:text=edit-,Bluestein%27s%20algorithm,-%5B7%5D">Bluestein's algorithm</Link> to make it support images of non-power-of-two dimensions.
                   (i promise this is <i>way</i> harder than it seems, and it required some crazy math.)
                 </div>
-                <div>
-                  <img src={fft} />
-                  <sub>^ the tool applied to a photo i took at the beach. i'm really proud of how this turned out.</sub>
-                </div>
-              </div>
-            </Project>
+              }
+            />
           </Category>
           <Category name="miscellaneous">
-            <Project name="Wind God Girl" id="wind-god-girl">
-              <div className="grid md:grid-cols-2 gap-4">
+            <Project
+              name="Wind God Girl"
+              id="wind-god-girl"
+              visual={
                 <div>
                   <iframe
                     className="w-full aspect-video"
@@ -182,6 +211,8 @@ function Portfolio() {
                     // allowfullscreen
                   />
                 </div>
+              }
+              description={
                 <div>
                   <Link to="https://gamebanana.com/mods/590855">Wind God Girl</Link> is a Celeste map i made for <Link to="https://gamebanana.com/jams/169">Music Translation Contest 3</Link> in spring 2025.
                   <br />
@@ -194,8 +225,8 @@ function Portfolio() {
                   <br />
                   the map got 31st in the contest with a total score of 8.5625, but i'm happy with that because my competition was really strong.
                 </div>
-              </div>
-            </Project>
+              }
+            />
           </Category>
         </div>
       </div>
