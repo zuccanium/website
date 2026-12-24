@@ -1,7 +1,6 @@
 import { Link, useLocation } from "react-router";
 import Project from "./components/Project";
 import Category from "./components/Category";
-import threadspinnerrotated from "./assets/threadspinnerrotated.png";
 import zuhplaceholder from "./assets/zuhplaceholder.png";
 import { useEffect } from "react";
 import dentist from "./assets/shaders/dentist.mp4";
@@ -11,6 +10,7 @@ import glowtracer from "./assets/shaders/glowtracer.mp4";
 import fft from "./assets/fft.png";
 import tsparser from "./assets/tsparser.png";
 import hdim from "./assets/hdim.png";
+import AutoPlayVideo from "./components/AutoPlayVideo";
 
 function Portfolio() {
   const location = useLocation();
@@ -43,13 +43,7 @@ function Portfolio() {
             <Project name="GooberHelper" id="gooberhelper">
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
-                  <video
-                    src="https://github.com/user-attachments/assets/94643343-9d08-46db-8b67-1592fd643b6e"
-                    muted
-                    autoPlay
-                    loop
-                    // controls
-                  />
+                  <AutoPlayVideo src="https://github.com/user-attachments/assets/94643343-9d08-46db-8b67-1592fd643b6e"/>
                   <sub>
                     ^ Celeste gameplay to demostrate GooberHelper features. this movement is <b>very much not possible</b> in regular Celeste.
                   </sub>
@@ -126,36 +120,19 @@ function Portfolio() {
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="grid grid-cols-2 grid-rows-2 gap-2">
                   <div>
-                    <video
-                      src={dentist}
-                      autoPlay
-                      muted
-                      loop
-                    />
+                    <AutoPlayVideo src={dentist} />
                     <sub><Link to="https://www.shadertoy.com/view/NclBz8">"evil dentist tunnel"</Link></sub>
                   </div>
                   <div>
-                    <video
-                      src={glowtracer}
-                      autoPlay
-                      muted
-                      loop
-                    />
+                    <AutoPlayVideo src={glowtracer} />
                     <sub><Link to="https://www.shadertoy.com/view/sfScz1">"weird glow tracer thing"</Link></sub>
                   </div>
                   <div>
-                    <img
-                      src={raytracer}
-                    />
+                    <img src={raytracer} />
                     <sub><Link to="https://www.shadertoy.com/view/f3BSRR">"ray buh again"</Link></sub>
                   </div>
                   <div>
-                    <video
-                      src={threadspinner}
-                      autoPlay
-                      muted
-                      loop
-                    />
+                    <AutoPlayVideo src={threadspinner} />
                     <sub><Link to="https://www.shadertoy.com/view/fcByRt">"thread spinner sdajklfehfgl"</Link></sub>
                   </div>
                 </div>
