@@ -9,7 +9,15 @@
   letter-spacing: 0.1px;
   color-scheme: light dark;
   color: #ffffff;
-  background: #000000;
+  background-image:
+    radial-gradient(circle at  50%  80%, #ACB1B3, transparent 60%),
+    radial-gradient(circle at  50%   0%, #A58884, transparent 40%),
+    radial-gradient(circle at  70% 100%, #BD5E4C, transparent 70%),
+    radial-gradient(circle at  30%  25%, #F7CCBF, transparent 70%),
+    radial-gradient(circle at  70%  25%, #8A87C4, transparent 70%),
+    radial-gradient(circle at   0%   0%, #AF85A5, transparent 70%),
+    radial-gradient(circle at   0% 100%, #B76443, transparent 70%),
+    radial-gradient(circle at 100%   0%, #F59A60, transparent 70%);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
