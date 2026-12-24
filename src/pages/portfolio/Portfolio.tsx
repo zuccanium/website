@@ -3,14 +3,14 @@ import Project from "./components/Project";
 import Category from "./components/Category";
 import zuhplaceholder from "./assets/zuhplaceholder.png";
 import { useEffect } from "react";
-import dentist from "./assets/shaders/dentist.mp4";
-import threadspinner from "./assets/shaders/threadspinner.mp4";
-import raytracer from "./assets/shaders/raytracer.png";
-import glowtracer from "./assets/shaders/glowtracer.mp4";
+import dentist from "./assets/shaders/dentist-small.mp4";
+import threadspinner from "./assets/shaders/threadspinner-small.mp4";
+import raytracer from "./assets/shaders/raytracer-small.png";
+import glowtracer from "./assets/shaders/glowtracer-small.mp4";
 import fft from "./assets/fft.png";
 import tsparser from "./assets/tsparser.png";
 import hdim from "./assets/hdim.png";
-import gooberhelperdemo from "./assets/gooberhelperdemo.mp4";
+import gooberhelperdemo from "./assets/gooberhelperdemo-small.mp4";
 import AutoPlayVideo from "./components/AutoPlayVideo";
 
 function Portfolio() {
