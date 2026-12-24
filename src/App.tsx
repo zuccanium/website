@@ -5,6 +5,7 @@ import Landing from "./pages/landing/Landing";
 import Layout from "./components/Layout";
 import ToolsRoutes from "./pages/tools/ToolsRoutes";
 import HDiminishedCompiler from "./pages/tools/h-diminished-compiler/HDiminishedCompiler";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -17,6 +18,8 @@ function App() {
 
           {/* backwards compatibility with old github pages routes */}
           <Route path="/compiler" element={<HDiminishedCompiler />} />
+          
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>
