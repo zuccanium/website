@@ -184,7 +184,7 @@ function Portfolio() {
               }
               description={
                 <div>
-                  i built <Link to="/fft">a tool</Link> that uses WebGPU to
+                  i built a tool that uses WebGPU to
                   compute the <Link to="https://en.wikipedia.org/wiki/Fast_Fourier_transform">Fast Fourier Transform</Link> of an image,
                   distort that,
                   and then undo the FFT to create some really weird results, all very efficiently on the GPU.
