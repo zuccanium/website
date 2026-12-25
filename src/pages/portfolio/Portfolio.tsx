@@ -3,6 +3,7 @@ import Project from "./components/Project";
 import Category from "./components/Category";
 import zuhplaceholder from "./assets/zuhplaceholder.png";
 import { useEffect } from "react";
+import threadspinnerrotated from "./assets/threadspinnerrotated.png";
 import dentist from "./assets/shaders/dentist-small.mp4";
 import threadspinner from "./assets/shaders/threadspinner-small.mp4";
 import raytracer from "./assets/shaders/raytracer-small.png";
@@ -32,8 +33,8 @@ function Portfolio() {
   }, [location]);
 
   return (
-    <main className={`w-full h-screen overflow-y-auto overflow-x-hidden`}>
-      <div className="flex justify-center bg-[url('src/pages/portfolio/assets/threadspinnerrotated.png')] bg-fixed bg-cover scroll-parallax [--scroll-parallax-offset:400px]">
+    <main className="w-full h-screen overflow-y-auto overflow-x-hidden">
+      <div className="flex justify-center bg-fixed bg-cover scroll-parallax [--scroll-parallax-offset:400px]" style={{background: `url("${threadspinnerrotated}")`}}>
         <div className="bg-black/50 backdrop-blur-lg md:w-250 px-5 py-2 shadow-2xl translate-z-0">
           <div className="h-8" />
           <section>
