@@ -34,7 +34,7 @@ function Portfolio() {
 
   return (
     <main className="w-full h-screen overflow-y-auto overflow-x-hidden">
-      <div className="flex justify-center bg-fixed bg-cover scroll-parallax [--scroll-parallax-offset:400px]" style={{background: `url("${threadspinnerrotated}")`}}>
+      <div className="flex justify-center bg-fixed bg-cover scroll-parallax [--scroll-parallax-offset:400px]" style={{ backgroundImage: `url("${threadspinnerrotated}")` }}>
         <div className="bg-black/50 backdrop-blur-lg md:w-250 px-5 py-2 shadow-2xl translate-z-0">
           <div className="h-8" />
           <section>
