@@ -1,7 +1,8 @@
 import { Link, useLocation } from "react-router";
 import Project from "./components/Project";
 import Category from "./components/Category";
-import zuhplaceholder from "./assets/zuhplaceholder.png";
+import lsp from "./assets/zuhdemo/lsp.png";
+import output from "./assets/zuhdemo/output.png";
 import { useEffect } from "react";
 import threadspinnerrotated from "./assets/threadspinnerrotated.png";
 import dentist from "./assets/shaders/dentist-small.mp4";
@@ -68,11 +69,19 @@ function Portfolio() {
               id="zuh"
               flipped
               visual={
-                <div>
-                  <img src={zuhplaceholder} />
-                  <sub>
-                    ^ example of Zuh code and demo of Visual Studio Code extension.
-                  </sub>
+                <div className="grid grid-cols-3 gap-2">
+                  <div className="col-span-2">
+                    <img src={lsp} />
+                    <sub>
+                      ^ example of Zuh code and demo of Visual Studio Code extension.
+                    </sub>
+                  </div>
+                  <div>
+                    <img src={output} />
+                    <sub>
+                      ^ YAML generated from output JSON schema.
+                    </sub>
+                  </div>
                 </div>
               }
               description={
