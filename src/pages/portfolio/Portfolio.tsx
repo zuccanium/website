@@ -173,8 +173,8 @@ function Portfolio() {
               }
             />
             <Project
-              name="FFT image distorting"
-              id="fft-image-distortion"
+              name="FFT image distorter"
+              id="fft-image-distorter"
               flipped
               visual={
                 <div>
