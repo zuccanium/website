@@ -184,10 +184,11 @@ function Portfolio() {
               }
               description={
                 <div>
-                  i built a tool that uses WebGPU to
+                  i built <Link to="https://github.com/zuccanium/fft-image-distorter">a tool</Link> that uses WebGPU to
                   compute the <Link to="https://en.wikipedia.org/wiki/Fast_Fourier_transform">Fast Fourier Transform</Link> of an image,
                   distort that,
                   and then undo the FFT to create some really weird results, all very efficiently on the GPU.
+                  you can try it on <Link to="https://zuccanium.github.io/fft-image-distorter/">its website</Link>!
                   <br />
                   <br />
                   i even implemented <Link to="https://en.wikipedia.org/wiki/Chirp_Z-transform#:~:text=edit-,Bluestein%27s%20algorithm,-%5B7%5D">Bluestein's algorithm</Link> to make it support images of non-power-of-two dimensions.
